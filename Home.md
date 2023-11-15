@@ -41,3 +41,8 @@ Utilizando los conceptos expuestos anteriormente debe:
 
 2. Aproximar el valor de las siguientes integrales definidas usando la funcion integracion creada en el paso 1.
 
+3. Calcula el error que se presenta en cada aproximación. El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:
+
+$$\text{valorEsperado} - \text{valorObtenido}$$
+
+Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
