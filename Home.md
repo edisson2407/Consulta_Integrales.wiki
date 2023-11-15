@@ -19,15 +19,25 @@ En este trabajo de consulta, exploraremos conceptos clave en programación funci
 
 Las funciones de orden superior son aquellas que pueden aceptar funciones como parámetros y/o devolver funciones como resultados. Este concepto es fundamental en programación funcional, permitiendo un código más modular y flexible.
 
-## Ejemplo de Función de Orden Superior en Scala**
+## Descripcion
 
-```scala
-// Función que toma otra función como parámetro
-def aplicarOperacion(x: Int, f: Int => Int): Int = {
-  f(x)
-}
+Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese método establece lo siguiente:
 
-// Uso de la función de orden superior
-val resultado = aplicarOperacion(5, (x) => x * 2)
-En este ejemplo, aplicarOperacion es una función de orden superior que toma un entero x y una función f, aplicando la función f al valor x.
+$$\int f(x)dx \approx \frac{(b – a)}{6} [f(a) + 4f(x) + f(b)]$$
+
+En donde:
+
+$$x̄ = \frac{(a + b)}{2}$$
+
+Un ejemplo de aproximación es el siguiente:
+
+$$I = \int_{3}^{5} (-x^2 + 8x – 12)dx \approx 7.33$$
+
+Utilizando los conceptos expuestos anteriormente debe:
+
+1. Crear una función con nombre (integración) que use el método de Simpson para calcular el valor aproximado de cualquier función f(x). Se recomienda analizar lo siguiente:
+    1. El tipo de dato que deberá devolver la función integración
+    2. Cuáles son los parámetros que recibe la función
+
+2. Aproximar el valor de las siguientes integrales definidas usando la funcion integracion creada en el paso 1.
 
