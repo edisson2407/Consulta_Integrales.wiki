@@ -23,7 +23,7 @@ Las funciones de orden superior son aquellas que pueden aceptar funciones como p
 
 Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese método establece lo siguiente:
 
-$$\int f(x)dx \approx \frac{(b – a)}{6} [f(a) + 4f(x) + f(b)]$$
+$$\int_{a}^{b} f(x)dx \cong (b – a) \frac{[f(a) + 4f(x) + f(b)]}{6}$$
 
 En donde:
 
@@ -31,7 +31,7 @@ $$x̄ = \frac{(a + b)}{2}$$
 
 Un ejemplo de aproximación es el siguiente:
 
-$$I = \int_{3}^{5} (-x^2 + 8x – 12)dx \approx 7.33$$
+$$I = \int_{3}^{5} (-x^2 + 8x – 12)dx \cong 7.33$$
 
 Utilizando los conceptos expuestos anteriormente debe:
 
@@ -43,6 +43,6 @@ Utilizando los conceptos expuestos anteriormente debe:
 
 3. Calcula el error que se presenta en cada aproximación. El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:
 
-$$\text{valorEsperado} - \text{valorObtenido}$$
+$$|\text{valorEsperado} - \text{valorObtenido}|$$
 
 Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
